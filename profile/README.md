@@ -20,7 +20,7 @@ this is the home place of the ANORRL (ANOtherRobloxRetakeLol) project, which aim
 
 we are constantly trying to innovate the client and site as to make sure everything is just right!
 
-**created and now canned by [kuro](https://github.com/2BEHDAMNED)**
+**created by [kuro](https://github.com/2BEHDAMNED)**
 
 ### .clarifications
 
